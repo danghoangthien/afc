@@ -1,0 +1,74 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "appName": "HEALTH APP"
+  },
+  "header": {
+    "record": "My Record",
+    "column": "Column"
+  },
+  "home": {
+    "bodyRecord": "BODY RECORD",
+    "bodyRecordSubtitle": "My Body Record",
+    "myExercise": "MY EXERCISE",
+    "myExerciseSubtitle": "My Exercise Record",
+    "myDiary": "MY DIARY",
+    "myDiarySubtitle": "My Diary",
+    "viewMoreRecords": "View More Records"
+  },
+  "record": {
+    "title": "MY RECORD",
+    "subtitle": "My Record",
+    "bodyRecord": "BODY RECORD",
+    "bodyRecordSubtitle": "My Body Record",
+    "myExercise": "MY EXERCISE",
+    "myExerciseSubtitle": "My Exercise Record",
+    "myDiary": "MY DIARY",
+    "myDiarySubtitle": "My Diary"
+  },
+  "column": {
+    "title": "COLUMN",
+    "subtitle": "Column List",
+    "viewMoreColumns": "View More Columns"
+  },
+  "recommendations": {
+    "recommendedColumn": "RECOMMENDED COLUMN",
+    "recommendedDiet": "RECOMMENDED DIET",
+    "recommendedBeauty": "RECOMMENDED BEAUTY",
+    "recommendedHealth": "RECOMMENDED HEALTH",
+    "recommended": "Recommended",
+    "diet": "Diet",
+    "beauty": "Beauty",
+    "health": "Health"
+  },
+  "recordTypes": {
+    "bodyRecord": "BODY RECORD",
+    "bodyRecordSubtitle": "My Body Record",
+    "myExercise": "MY EXERCISE",
+    "myExerciseSubtitle": "My Exercise Record",
+    "myDiary": "MY DIARY",
+    "myDiarySubtitle": "My Diary"
+  },
+  "chart": {
+    "fat": "Fat",
+    "muscle": "Muscle"
+  },
+  "footer": {
+    "copyright": "© 2024 Health App. All rights reserved."
+  },
+  "months": {
+    "january": "Jan",
+    "february": "Feb",
+    "march": "Mar",
+    "april": "Apr",
+    "may": "May",
+    "june": "Jun",
+    "july": "Jul",
+    "august": "Aug",
+    "september": "Sep",
+    "october": "Oct",
+    "november": "Nov",
+    "december": "Dec"
+  }
+}
+

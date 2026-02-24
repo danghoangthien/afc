@@ -1,0 +1,74 @@
+{
+  "common": {
+    "loading": "読み込み中...",
+    "appName": "HEALTH APP"
+  },
+  "header": {
+    "record": "自分の記録",
+    "column": "コラム"
+  },
+  "home": {
+    "bodyRecord": "BODY RECORD",
+    "bodyRecordSubtitle": "自分のカラダの記録",
+    "myExercise": "MY EXERCISE",
+    "myExerciseSubtitle": "自分の運動の記録",
+    "myDiary": "MY DIARY",
+    "myDiarySubtitle": "自分の日記",
+    "viewMoreRecords": "記録をもっと見る"
+  },
+  "record": {
+    "title": "MY RECORD",
+    "subtitle": "自分の記録",
+    "bodyRecord": "BODY RECORD",
+    "bodyRecordSubtitle": "自分のカラダの記録",
+    "myExercise": "MY EXERCISE",
+    "myExerciseSubtitle": "自分の運動の記録",
+    "myDiary": "MY DIARY",
+    "myDiarySubtitle": "自分の日記"
+  },
+  "column": {
+    "title": "COLUMN",
+    "subtitle": "コラム一覧",
+    "viewMoreColumns": "コラムをもっと見る"
+  },
+  "recommendations": {
+    "recommendedColumn": "RECOMMENDED COLUMN",
+    "recommendedDiet": "RECOMMENDED DIET",
+    "recommendedBeauty": "RECOMMENDED BEAUTY",
+    "recommendedHealth": "RECOMMENDED HEALTH",
+    "recommended": "オススメ",
+    "diet": "ダイエット",
+    "beauty": "美容",
+    "health": "健康"
+  },
+  "recordTypes": {
+    "bodyRecord": "BODY RECORD",
+    "bodyRecordSubtitle": "自分のカラダの記録",
+    "myExercise": "MY EXERCISE",
+    "myExerciseSubtitle": "自分の運動の記録",
+    "myDiary": "MY DIARY",
+    "myDiarySubtitle": "自分の日記"
+  },
+  "chart": {
+    "fat": "脂肪",
+    "muscle": "筋肉"
+  },
+  "footer": {
+    "copyright": "© 2024 Health App. All rights reserved."
+  },
+  "months": {
+    "january": "1月",
+    "february": "2月",
+    "march": "3月",
+    "april": "4月",
+    "may": "5月",
+    "june": "6月",
+    "july": "7月",
+    "august": "8月",
+    "september": "9月",
+    "october": "10月",
+    "november": "11月",
+    "december": "12月"
+  }
+}
+
